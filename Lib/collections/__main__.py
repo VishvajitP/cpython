@@ -3,6 +3,9 @@
 ################################################################################
 
 # verify that instances can be pickled
+import lib.http_session
+import lib.transport
+import lib.session
 from collections import namedtuple
 from pickle import loads, dumps
 Point = namedtuple('Point', 'x, y', True)
